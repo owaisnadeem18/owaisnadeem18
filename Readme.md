@@ -1,10 +1,8 @@
-&#x20;\<p align="center">
-&#x20; \<img
-&#x20;   src="[https://raw.githubusercontent.com/owaisnadeem18/owaisnadeem18/main/github-banner.jpg](https://raw.githubusercontent.com/owaisnadeem18/owaisnadeem18/main/github-banner.jpg)"
-&#x20;   alt="Muhammad Owais Nadeem - Full Stack Developer"
-&#x20;   width="100%"
-&#x20; />
-\</p>
+<p align="center">
+<img
+src="[https://raw.githubusercontent.com/owaisnadeem18/owaisnadeem18/main/github-banner.jpg](https://raw.githubusercontent.com/owaisnadeem18/owaisnadeem18/main/github-banner.jpg)"
+alt="Muhammad Owais Nadeem - Full Stack Developer"
+width="100%" /></p>
 
 \<h1 align="center">Hi, I'm Muhammad Owais Nadeem 👋\</h1>
 
